@@ -1,0 +1,33 @@
+QS -> DNS: reg services
+activate DNS
+DNS --> QS: reg services
+deactivate DNS
+
+Server -> DNS: where is QS?
+activate DNS
+DNS --> Server: here is it
+deactivate DNS
+
+Server -> QS: give it to me baby
+activate QS
+QS --> Server: uhan, uhan!
+deactivate QS
+
+Clients -> DNS: hey, position queue, plase.
+activate DNS
+DNS --> Clients: here is it
+deactivate DNS
+
+Clients -> QS: put us on the quere!
+activate QS
+QS --> Clients: yes, man!
+deactivate QS
+
+Clients -> QS: update my position
+activate QS
+QS -> Server: You better work bitch
+activate Server
+Server --> QS: it just not fear! ohoh, ohoh!
+deactivate Server
+QS --> Clients: broadcasting updated information
+deactivate QS
