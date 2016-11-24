@@ -1,6 +1,6 @@
 QS -> DNS: reg services
 activate DNS
-DNS --> QS: reg services
+DNS --> QS: ok
 deactivate DNS
 
 Server -> DNS: where is QS?
@@ -8,9 +8,9 @@ activate DNS
 DNS --> Server: here is it
 deactivate DNS
 
-Server -> QS: give it to me baby
+Server -> QS: server sign
 activate QS
-QS --> Server: uhan, uhan!
+QS --> Server: ok!
 deactivate QS
 
 Clients -> DNS: hey, position queue, plase.
@@ -18,16 +18,19 @@ activate DNS
 DNS --> Clients: here is it
 deactivate DNS
 
-Clients -> QS: put us on the quere!
+Clients -> QS: sign()
 activate QS
-QS --> Clients: yes, man!
+QS --> Clients: yes, here is your name: "kjOkp"
 deactivate QS
 
-Clients -> QS: update my position
+Clients -> QS: update()
 activate QS
-QS -> Server: You better work bitch
+QS --> Clients: ok
+QS -> Server: Update clients data
+deactivate QS
 activate Server
-Server --> QS: it just not fear! ohoh, ohoh!
+Server --> QS: post-processed data
 deactivate Server
-QS --> Clients: broadcasting updated information
+activate QS
+QS --> Clients: broadcast updated information for clients
 deactivate QS
